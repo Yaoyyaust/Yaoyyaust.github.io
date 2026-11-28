@@ -368,7 +368,7 @@ description: Lecturer, Anhui University of Science & Technology
           Visual Informatics (CAD/Graphics 2026).
         </div>
         <div class="yy-publication-links">
-          <a href="{{ '/assets/publications/2026-cag-navigation/paper.pdf' | relative_url }}" target="_blank" rel="noopener">[paper]</a>
+          <a href="{{ 'https://www.sciencedirect.com/science/article/pii/S2468502X26000719' | relative_url }}" target="_blank" rel="noopener">[paper]</a>
         </div>
       </div>
     </div>
