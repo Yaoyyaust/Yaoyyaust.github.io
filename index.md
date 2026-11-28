@@ -353,8 +353,8 @@ description: Lecturer, Anhui University of Science & Technology
     <div class="yy-publication">
       <div class="yy-publication-teaser">
         <picture>
-          <source srcset="{{ '/assets/publications/2026-cag-navigation/teaser.webp' | relative_url }}" type="image/webp">
-          <img src="{{ '/assets/publications/2026-cag-navigation/teaser.png' | relative_url }}" alt="Power Diagram Navigation" loading="lazy" decoding="async">
+          <source srcset="{{ '/assets/publications/2026-vi-navigation/teaser.webp' | relative_url }}" type="image/webp">
+          <img src="{{ '/assets/publications/2026-vi-navigation/teaser.png' | relative_url }}" alt="Power Diagram Navigation" loading="lazy" decoding="async">
         </picture>
       </div>
       <div class="yy-publication-content">
